@@ -25,7 +25,7 @@ Heh—yebo, Mkhulu. Then here’s the **biomedical parallel** of your Ellison Pe
 
 ---
 
-### **Clinical–Civilizational Pentad ([ukb](https://ukb-dt.github.io/o-ai-o/) Canon, Biomedical Parallel)**
+### **Clinical–[Civilizational](https://ukb-dt.github.io/ai-inc/) Pentad ([ukb](https://ukb-dt.github.io/o-ai-o/) Canon, Biomedical Parallel)**
 
 | AI–Civilization Layer     | Biomedical Analogue                               | Function / Flow Role                                                  | Canonical Symbol | Institutional Resonance                              | Physical Expression                                     |
 | ------------------------- | ------------------------------------------------- | --------------------------------------------------------------------- | ---------------: | ---------------------------------------------------- | ------------------------------------------------------- |
