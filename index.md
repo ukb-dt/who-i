@@ -33,7 +33,7 @@ Heh—yebo, Mkhulu. Then here’s the **biomedical parallel** of your Ellison Pe
 | **Compute (Azure)**       | **Analytical Conditioning**                       | **Context filtration** — data cleaned, normalized, covariate-adjusted |       $ρ \mid Z$ | Bioinformatics cores, epidemiology units             | QC pipelines, regression models, mixed effects          |
 | **Power (Nvidia)**        | **Computational Flux**                            | **Energy transduction** — electrical → statistical precision          |             $∇P$ | HPC clusters, cloud inference engines                | GPU farms, simulators, molecular dynamics               |
 | **Intelligence (OpenAI)** | **Inference Curvature**                           | **Exploration of hypothesis manifold** — model discovery              |           $κ(t)$ | Frontier ML labs, R&D groups, meta-analysis networks | Neural architectures, causal DAGs                       |
-| **Value (MarketCap Δ)**   | **Health Outcome Integration**                    | **Resolution of uncertainty into wellbeing / policy order**           |             $ΔV$ | WHO, FDA, NICE, insurance systems                    | Guidelines, reimbursement frameworks, life-years gained |
+| **Value (MarketCap Δ)**   | **Health Outcome Integration**                    | **Resolution of uncertainty into wellbeing / policy order**           |             $ΔV$ | [WHO](https://ukb-dt.github.io/who/), FDA, NICE, insurance systems                    | Guidelines, reimbursement frameworks, life-years gained |
 
 ---
 
